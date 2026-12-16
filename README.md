@@ -1,6 +1,6 @@
 ## Snake Game in PDF
 
-A simple Snake game that runs inside a PDF.[Try the game](https://samidukushalaya.github.io/snakepdf/snake.pdf)
+A simple Snake game that runs inside a PDF.
 
 ## Credit
 
