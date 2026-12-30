@@ -1,7 +1,7 @@
 ## Snake Game in PDF
 
-A simple Snake game that runs inside a PDF.<br>
-This works in PDFium (Chromium-based browsers) and PDF.js (Firefox).
+A simple Snake game that runs inside a PDF (in most browsers).<br>
+ 
 
 ## Credit
 
